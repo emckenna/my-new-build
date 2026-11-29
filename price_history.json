@@ -1200,6 +1200,13 @@
       "amazon": 442.99,
       "pricify": 399.99,
       "lowest": 399.99
+    },
+    {
+      "date": "2026-11-29",
+      "microcenter": 399.99,
+      "amazon": 442.99,
+      "pricify": 399.99,
+      "lowest": 399.99
     }
   ],
   "gpu": [
@@ -2385,6 +2392,9 @@
     },
     {
       "date": "2026-11-28"
+    },
+    {
+      "date": "2026-11-29"
     }
   ],
   "ram": [
@@ -3552,6 +3562,11 @@
       "date": "2026-11-28",
       "amazon": 1284.77,
       "lowest": 1284.77
+    },
+    {
+      "date": "2026-11-29",
+      "amazon": 1284.77,
+      "lowest": 1284.77
     }
   ],
   "motherboard": [
@@ -4532,6 +4547,11 @@
     },
     {
       "date": "2026-11-28",
+      "amazon": 179.99,
+      "lowest": 179.99
+    },
+    {
+      "date": "2026-11-29",
       "amazon": 179.99,
       "lowest": 179.99
     }
@@ -5698,6 +5718,12 @@
       "date": "2026-11-28",
       "microcenter": 649.99,
       "amazon": 970.0,
+      "lowest": 649.99
+    },
+    {
+      "date": "2026-11-29",
+      "microcenter": 649.99,
+      "amazon": 1099.99,
       "lowest": 649.99
     }
   ],
@@ -6898,6 +6924,11 @@
       "date": "2026-11-28",
       "microcenter": 194.99,
       "lowest": 194.99
+    },
+    {
+      "date": "2026-11-29",
+      "microcenter": 194.99,
+      "lowest": 194.99
     }
   ],
   "psu": [
@@ -8068,6 +8099,12 @@
       "amazon": 121.59,
       "pricify": 121.59,
       "lowest": 121.59
+    },
+    {
+      "date": "2026-11-29",
+      "amazon": 121.59,
+      "pricify": 121.59,
+      "lowest": 121.59
     }
   ],
   "ram_32gb": [
@@ -8108,6 +8145,11 @@
     },
     {
       "date": "2026-11-28",
+      "amazon": 639.99,
+      "lowest": 639.99
+    },
+    {
+      "date": "2026-11-29",
       "amazon": 639.99,
       "lowest": 639.99
     }
@@ -8159,6 +8201,12 @@
       "microcenter": 349.99,
       "amazon": 419.0,
       "lowest": 349.99
+    },
+    {
+      "date": "2026-11-29",
+      "microcenter": 349.99,
+      "amazon": 419.0,
+      "lowest": 349.99
     }
   ],
   "gpu_5080_asus_prime_evo": [
@@ -8182,6 +8230,12 @@
     },
     {
       "date": "2026-11-28",
+      "microcenter": 2349.99,
+      "pricify": 2349.99,
+      "lowest": 2349.99
+    },
+    {
+      "date": "2026-11-29",
       "microcenter": 2349.99,
       "pricify": 2349.99,
       "lowest": 2349.99
@@ -8211,6 +8265,12 @@
       "microcenter": 2349.99,
       "pricify": 2349.99,
       "lowest": 2349.99
+    },
+    {
+      "date": "2026-11-29",
+      "microcenter": 2349.99,
+      "pricify": 2349.99,
+      "lowest": 2349.99
     }
   ],
   "gpu_5080_gigabyte_windforce": [
@@ -8233,6 +8293,12 @@
     },
     {
       "date": "2026-11-28",
+      "microcenter": 2179.99,
+      "pricify": 2179.99,
+      "lowest": 2179.99
+    },
+    {
+      "date": "2026-11-29",
       "microcenter": 2179.99,
       "pricify": 2179.99,
       "lowest": 2179.99
@@ -8259,6 +8325,12 @@
     },
     {
       "date": "2026-11-28",
+      "microcenter": 1549.99,
+      "pricify": 1449.99,
+      "lowest": 1449.99
+    },
+    {
+      "date": "2026-11-29",
       "microcenter": 1549.99,
       "pricify": 1449.99,
       "lowest": 1449.99
