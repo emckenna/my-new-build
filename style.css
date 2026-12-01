@@ -162,12 +162,13 @@ a:hover { text-decoration: underline; }
   color: #4ade80;
 }
 .gpu-table-scroll { overflow-x: auto; }
-.gpu-table { min-width: 980px; }
+.gpu-table { min-width: 1120px; }
 .gpu-table th, .gpu-table td { vertical-align: top; }
 .gpu-table tbody th { color: #e2e8f0; font-size: 0.9rem; font-weight: 600; text-transform: none; letter-spacing: normal; }
 .gpu-table tbody tr.selected td, .gpu-table tbody tr.selected th { background: #172a22; }
 .gpu-description { display: block; max-width: 34rem; margin-top: 0.35rem; color: #94a3b8; font-size: 0.8rem; font-weight: 400; line-height: 1.4; }
 .gpu-price { font-size: 1.1rem; font-weight: 700; color: #e2e8f0; white-space: nowrap; }
+.gpu-uplift { color: #4ade80; font-weight: 600; white-space: nowrap; }
 .gpu-meta { color: #64748b; font-size: 0.8rem; }
 .gpu-id { color: #64748b; font-size: 0.75rem; }
 .gpu-id code { color: #cbd5e1; }

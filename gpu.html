@@ -20,6 +20,7 @@
           <tr>
             <th scope="col">GPU</th>
             <th scope="col">Price</th>
+            <th scope="col">Raster uplift vs. RTX 3080</th>
             <th scope="col">Build total</th>
             <th scope="col">GPU ID</th>
             <th scope="col">Retailers</th>
@@ -107,6 +108,7 @@
                 ${selected ? '<span class="gpu-selected">Preview selected</span>' : ''}
               </th>
               <td class="gpu-price">${fmt(price)}</td>
+              <td class="gpu-uplift">${part.raster_uplift_vs_rtx3080 ?? '—'}</td>
               <td class="gpu-meta">${total != null ? fmt(total) : 'Pending'}</td>
               <td class="gpu-id"><code>${part.id}</code> <button type="button" class="copy-id">Copy</button></td>
               <td class="gpu-links">

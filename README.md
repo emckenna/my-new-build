@@ -54,6 +54,15 @@ CCC_RSS_URL=xxx ./fetch.sh
 
 Omit `CCC_RSS_URL` to skip Amazon prices. Pass `--dry-run` to `scripts/fetch_prices.py` to fetch without writing files. Newegg and Micro Center block most home and server IPs, so expect 403s for those.
 
+## Checking build status
+
+Print a compact total, selected GPU, stale/missing prices, recent movements, and alternative deltas without reading the generated JSON files manually:
+
+```bash
+python3 scripts/build_status.py
+python3 scripts/build_status.py --json
+```
+
 Telegram alerts are currently turned off (the `send_telegram` call is commented out); the summary message is printed instead.
 
 ## Triggering a manual price fetch
