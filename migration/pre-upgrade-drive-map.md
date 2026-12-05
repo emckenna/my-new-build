@@ -92,6 +92,31 @@ may not have been fully inspected. The `Users` folders and named work/media
 folders are the priority for backup; Windows, Program Files, recycle bins,
 and system metadata generally do not need to be copied.
 
+## Drive age estimates
+
+These are **model age estimates**, not the age of the individual physical
+drives. Windows did not expose SMART power-on hours, and no purchase records
+were available, so actual manufacture, purchase, and usage dates cannot be
+determined from this machine alone.
+
+As of **2026-12-05**:
+
+| Drive/model | Earliest reliable model date | Approximate model age |
+|---|---:|---:|
+| Samsung 870 EVO 1TB | 2021-01-20 | 5 years, 10 months |
+| Samsung 850 PRO 512GB | 2014-07-01 | 12 years, 5 months |
+| Samsung 840 PRO Series | 2012-09-24 | 14 years, 2 months |
+| Seagate ST33000651AS | 2011-03 | 15 years, 9 months |
+| Seagate ST8000DX001 | 2015 documentation; exact retail date uncertain | About 11 years |
+
+Sources:
+
+- [Samsung 870 EVO release](https://news.samsungsemiconductor.com/global/samsung-introduces-latest-in-its-worlds-best-selling-consumer-sata-ssd-series-the-870-evo/)
+- [Samsung 850 PRO announcement](https://news.samsung.com/global/samsung-introduces-new-branded-ssd-powered-by-3d-v-nand)
+- [Samsung 840 PRO launch coverage](https://pcper.com/2012/09/samsung-launches-new-840-840-pro-ssd-series-at-global-ssd-summit/)
+- [Seagate ST33000651AS shipping announcement](https://techcrunch.com/2011/03/01/seagate-now-shipping-a-3tb-enterprise-hard-drive/)
+- [Seagate 8TB product documentation](https://www.seagate.com/www-content/product-content/desktop-hdd-fam/en-us/docs/100782401c.pdf)
+
 ## Suggested capture commands
 
 Run these on the current PC and save the output somewhere accessible before
