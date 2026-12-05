@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Record - Whisper Beast 2026</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <nav class="page-nav">
+      <a href="index.html">Dashboard</a>
+      <a href="gpu.html">GPU options</a>
+    </nav>
+    <h1 id="build-name">Loading...</h1>
+    <p class="subtitle">Purchase record and pre-build baseline. Costs remain blank until actual purchases are entered.</p>
+
+    <div class="summary">
+      <div class="card">
+        <div class="label">Paid / recorded</div>
+        <div class="value neutral" id="paid-total">—</div>
+      </div>
+      <div class="card">
+        <div class="label">Costs pending</div>
+        <div class="value neutral" id="pending-count">—</div>
+      </div>
+      <div class="card">
+        <div class="label">Budget</div>
+        <div class="value neutral" id="budget">—</div>
+      </div>
+      <div class="card">
+        <div class="label">Budget remaining</div>
+        <div class="value neutral" id="budget-remaining">—</div>
+      </div>
+    </div>
+
+    <div id="error" role="alert"></div>
+
+    <section class="record-section" aria-labelledby="parts-title">
+      <h2 id="parts-title">Build components</h2>
+      <p class="record-note">Edit <code>build_record.json</code> after each purchase. These are actual costs, not live prices.</p>
+      <div class="table-scroll">
+        <table class="record-table">
+          <caption class="sr-only">Build components and recorded purchase costs</caption>
+          <thead>
+            <tr>
+              <th scope="col">Component</th>
+              <th scope="col">Status</th>
+              <th scope="col">Retailer</th>
+              <th scope="col">Paid</th>
+              <th scope="col">Notes</th>
+            </tr>
+          </thead>
+          <tbody id="record-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="record-section" aria-labelledby="baseline-title">
+      <h2 id="baseline-title">Pre-build benchmark baseline</h2>
+      <p class="record-note">Scores are preserved with the original report date and should be compared only against later runs using the same benchmark revision.</p>
+      <div class="baseline" id="baseline"></div>
+    </section>
+  </main>
+
+  <script>
+    const fmt = value => value == null
+      ? 'Pending'
+      : '$' + Number(value).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+    async function main() {
+      try {
+        const response = await fetch('build_record.json?t=' + Date.now());
+        if (!response.ok) throw new Error(`build_record.json returned ${response.status}`);
+        const record = await response.json();
+        const paidItems = record.items.filter(item => item.purchase_price != null);
+        const pendingItems = record.items.filter(item => item.purchase_price == null);
+        const paidTotal = paidItems.reduce((sum, item) => sum + item.purchase_price, 0);
+
+        document.getElementById('build-name').textContent = record.name;
+        document.getElementById('paid-total').textContent = fmt(paidTotal);
+        document.getElementById('pending-count').textContent = pendingItems.length;
+        document.getElementById('budget').textContent = fmt(record.budget);
+        document.getElementById('budget-remaining').textContent = fmt(record.budget - paidTotal);
+
+        document.getElementById('record-body').innerHTML = record.items.map(item => `
+          <tr>
+            <th scope="row">${item.name}<span class="record-category">${item.category}</span></th>
+            <td><span class="record-status ${item.status}">${item.status}</span></td>
+            <td>${item.retailer}</td>
+            <td>${fmt(item.purchase_price)}</td>
+            <td>${item.note ?? ''}</td>
+          </tr>
+        `).join('');
+
+        const baseline = record.baseline;
+        document.getElementById('baseline').innerHTML = `
+          <p><strong>Source:</strong> <a href="${baseline.url}" target="_blank" rel="noopener">${baseline.source} report</a></p>
+          <p><strong>Captured:</strong> ${baseline.captured_at}</p>
+          <p><strong>CPU:</strong> ${baseline.cpu}</p>
+          <p><strong>GPU:</strong> ${baseline.gpu}</p>
+          <p><strong>RAM:</strong> ${baseline.ram}</p>
+          <p>${baseline.notes}</p>
+        `;
+      } catch (error) {
+        document.getElementById('error').textContent = 'Error loading build record: ' + error.message;
+      }
+    }
+
+    main();
+  </script>
+</body>
+</html>

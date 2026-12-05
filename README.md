@@ -27,6 +27,8 @@ parts.json                      # build definition (source of truth)
 prices.json                     # last fetched prices (written by Action)
 price_history.json              # daily price history (written by Action)
 index.html                      # dashboard
+build.html                      # purchase record and benchmark baseline
+build_record.json               # actual purchase costs and benchmark snapshot
 style.css                       # dashboard styles
 fetch.sh                        # run the fetch locally (sets up .venv)
 scripts/
@@ -35,6 +37,14 @@ scripts/
   workflows/
     fetch-prices.yml            # cron every 4h + on-demand dispatch
 ```
+
+The Build Record page is a separate snapshot of actual purchase costs:
+
+```text
+https://emckenna.github.io/my-new-build/build.html
+```
+
+Update `build_record.json` with purchase prices and statuses as parts arrive. It does not replace the live price data.
 
 ## Viewing the dashboard locally
 

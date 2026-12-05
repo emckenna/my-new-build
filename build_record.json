@@ -1,0 +1,99 @@
+{
+  "id": "whisper-beast-2026",
+  "name": "Whisper Beast 2026",
+  "status": "pre-build",
+  "budget": 3100,
+  "started_at": "2026-12-03",
+  "items": [
+    {
+      "id": "cpu",
+      "name": "AMD Ryzen 7 9850X3D",
+      "category": "CPU",
+      "status": "planned",
+      "purchase_price": null,
+      "retailer": "Micro Center"
+    },
+    {
+      "id": "ram",
+      "name": "KLEVV FIT V 32GB DDR5-6000 CL30 (2x16GB)",
+      "category": "Memory",
+      "status": "planned",
+      "purchase_price": null,
+      "retailer": "Micro Center",
+      "note": "Model 5AGU880-60A300L; AMD EXPO"
+    },
+    {
+      "id": "motherboard",
+      "name": "ASRock X870 LiveMixer WiFi",
+      "category": "Motherboard",
+      "status": "planned",
+      "purchase_price": null,
+      "retailer": "Micro Center"
+    },
+    {
+      "id": "storage",
+      "name": "Samsung 9100 Pro 2TB PCIe 5.0 NVMe",
+      "category": "Storage",
+      "status": "planned",
+      "purchase_price": null,
+      "retailer": "Micro Center"
+    },
+    {
+      "id": "case",
+      "name": "Fractal Design Define 7",
+      "category": "Case",
+      "status": "planned",
+      "purchase_price": null,
+      "retailer": "Micro Center"
+    },
+    {
+      "id": "psu",
+      "name": "Corsair RM1000e 1000W",
+      "category": "Power supply",
+      "status": "planned",
+      "purchase_price": null,
+      "retailer": "Micro Center"
+    },
+    {
+      "id": "cooler",
+      "name": "Arctic Liquid Freezer III Pro 360 A-RGB",
+      "category": "CPU cooler",
+      "status": "planned",
+      "purchase_price": null,
+      "retailer": "Amazon"
+    },
+    {
+      "id": "gpu",
+      "name": "Existing Nvidia RTX 3080 12GB",
+      "category": "GPU",
+      "status": "owned",
+      "purchase_price": null,
+      "retailer": "Existing"
+    },
+    {
+      "id": "fans",
+      "name": "Define 7 included case fans",
+      "category": "Cooling",
+      "status": "included",
+      "purchase_price": 0,
+      "retailer": "Fractal Design"
+    },
+    {
+      "id": "os",
+      "name": "Windows 11 Pro via transferred retail license",
+      "category": "Operating system",
+      "status": "owned",
+      "purchase_price": 0,
+      "retailer": "Existing license"
+    }
+  ],
+  "baseline": {
+    "source": "UserBenchmark",
+    "url": "https://www.userbenchmark.com/UserRun/68032408",
+    "captured_at": "2024-12-03",
+    "cpu": "Intel Core i7-6850K - 82.6%",
+    "gpu": "Nvidia RTX 3080 12GB - 79.6%",
+    "ram": "Corsair Vengeance LPX DDR4 2666 C16 4x8GB - 105.1%",
+    "notes": "Pre-build baseline from the existing X99 system."
+  }
+}
