@@ -11,7 +11,7 @@
       "category": "CPU",
       "status": "owned",
       "purchase_price": 399.99,
-      "retailer": "Not specified"
+      "retailer": "Micro Center"
     },
     {
       "id": "ram",
@@ -19,7 +19,7 @@
       "category": "Memory",
       "status": "owned",
       "purchase_price": 469.99,
-      "retailer": "Not specified",
+      "retailer": "Micro Center",
       "note": "Model 5AGU880-60A300L; AMD EXPO"
     },
     {
@@ -28,7 +28,7 @@
       "category": "Motherboard",
       "status": "owned",
       "purchase_price": 189.99,
-      "retailer": "Not specified"
+      "retailer": "Amazon"
     },
     {
       "id": "storage",
@@ -36,7 +36,7 @@
       "category": "Storage",
       "status": "owned",
       "purchase_price": 384.99,
-      "retailer": "Not specified"
+      "retailer": "Amazon"
     },
     {
       "id": "case",
@@ -44,7 +44,7 @@
       "category": "Case",
       "status": "owned",
       "purchase_price": 194.99,
-      "retailer": "Not specified"
+      "retailer": "Micro Center"
     },
     {
       "id": "psu",
@@ -52,7 +52,7 @@
       "category": "Power supply",
       "status": "owned",
       "purchase_price": 179.99,
-      "retailer": "Not specified"
+      "retailer": "Micro Center"
     },
     {
       "id": "cooler",
@@ -60,7 +60,7 @@
       "category": "CPU cooler",
       "status": "owned",
       "purchase_price": 76.99,
-      "retailer": "Not specified"
+      "retailer": "Amazon"
     },
     {
       "id": "gpu",
@@ -68,7 +68,8 @@
       "category": "GPU",
       "status": "owned",
       "purchase_price": 0,
-      "retailer": "Existing"
+      "retailer": "Micro Center",
+      "note": "Reused from previous system"
     },
     {
       "id": "fans",
@@ -76,7 +77,8 @@
       "category": "Cooling",
       "status": "included",
       "purchase_price": 0,
-      "retailer": "Fractal Design"
+      "retailer": "Micro Center",
+      "note": "Included with case"
     }
   ],
   "baseline": {
