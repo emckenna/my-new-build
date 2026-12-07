@@ -8379,8 +8379,8 @@
     {
       "date": "2026-12-07",
       "amazon": 139.99,
-      "pricify": 121.59,
-      "lowest": 121.59
+      "pricify": 139.99,
+      "lowest": 139.99
     }
   ],
   "ram_32gb": [
@@ -8572,8 +8572,8 @@
     {
       "date": "2026-12-07",
       "amazon": 499.99,
-      "pricify": 349.99,
-      "lowest": 349.99
+      "pricify": 399.99,
+      "lowest": 399.99
     }
   ],
   "gpu_5080_asus_prime_evo": [
@@ -8647,8 +8647,8 @@
     },
     {
       "date": "2026-12-07",
-      "pricify": 2349.99,
-      "lowest": 2349.99
+      "pricify": 2199.99,
+      "lowest": 2199.99
     }
   ],
   "gpu_5080_msi_gaming_trio": [
@@ -8872,6 +8872,21 @@
       "date": "2026-12-07",
       "pricify": 1449.99,
       "lowest": 1449.99
+    }
+  ],
+  "ram_klevv_fit_v": [
+    {
+      "date": "2026-12-07"
+    }
+  ],
+  "storage_samsung_990_pro_2tb": [
+    {
+      "date": "2026-12-07"
+    }
+  ],
+  "psu_rm1000e_platinum": [
+    {
+      "date": "2026-12-07"
     }
   ]
 }

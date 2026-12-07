@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-07T07:07:11.201154+00:00",
+  "last_fetched": "2026-12-07T21:32:39.212222+00:00",
   "parts": {
     "cpu": {
       "newegg": 484.0,
@@ -10,8 +10,8 @@
       "pricify_url": "https://cpu.live/cpus/amd-ryzen-7-9850x3d",
       "fetched_at": {
         "microcenter": "2026-11-30T07:08:33.446678+00:00",
-        "amazon": "2026-12-07T07:07:11.201154+00:00",
-        "pricify": "2026-11-30T04:59:59+00:00"
+        "amazon": "2026-12-07T21:32:39.212222+00:00",
+        "pricify": "2026-12-07T04:59:59+00:00"
       },
       "lowest_price": 399.99,
       "lowest_at": "pricify",
@@ -34,18 +34,18 @@
     },
     "gpu_5080_asus_prime_evo": {
       "microcenter": 2349.99,
-      "pricify": 2349.99,
-      "pricify_store": "Micro Center (in store)",
+      "pricify": 2199.99,
+      "pricify_store": "Newegg",
       "pricify_url": "https://rtx.live/cards/asus-geforce-rtx-5080-prime-evo-oc-triple-fan",
       "fetched_at": {
         "microcenter": "2026-12-01T15:05:01.304768+00:00",
-        "pricify": "2026-11-30T04:59:59+00:00"
+        "pricify": "2026-12-07T04:59:59+00:00"
       },
-      "lowest_price": 2349.99,
+      "lowest_price": 2199.99,
       "lowest_at": "pricify",
       "stale": false,
       "previous_lowest": 2349.99,
-      "movement": "flat"
+      "movement": "down"
     },
     "gpu_5080_msi_gaming_trio": {
       "microcenter": 2349.99,
@@ -54,7 +54,7 @@
       "pricify_url": "https://rtx.live/cards/msi-geforce-rtx-5080-gaming-trio-overclocked-triple-fan-16gb-gddr7",
       "fetched_at": {
         "microcenter": "2026-12-02T13:39:59.797965+00:00",
-        "pricify": "2026-11-30T04:59:59+00:00"
+        "pricify": "2026-12-07T04:59:59+00:00"
       },
       "lowest_price": 2349.99,
       "lowest_at": "pricify",
@@ -69,7 +69,7 @@
       "pricify_url": "https://rtx.live/cards/gigabyte-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7",
       "fetched_at": {
         "microcenter": "2026-12-01T15:05:01.304768+00:00",
-        "pricify": "2026-11-30T04:59:59+00:00"
+        "pricify": "2026-12-07T04:59:59+00:00"
       },
       "lowest_price": 2179.99,
       "lowest_at": "pricify",
@@ -84,7 +84,7 @@
       "pricify_url": "https://rtx.live/cards/asus-geforce-rtx-5070-ti-prime-overclocked-triple-fan-16gb-gddr7",
       "fetched_at": {
         "microcenter": "2026-11-30T07:08:33.446678+00:00",
-        "pricify": "2026-11-30T04:59:59+00:00"
+        "pricify": "2026-12-07T04:59:59+00:00"
       },
       "lowest_price": 1449.99,
       "lowest_at": "pricify",
@@ -97,7 +97,7 @@
       "microcenter": 899.99,
       "amazon": 1284.77,
       "fetched_at": {
-        "amazon": "2026-12-07T07:07:11.201154+00:00"
+        "amazon": "2026-12-07T21:32:39.212222+00:00"
       },
       "lowest_price": 1284.77,
       "lowest_at": "amazon",
@@ -108,7 +108,7 @@
     "ram_32gb": {
       "amazon": 649.99,
       "fetched_at": {
-        "amazon": "2026-12-07T07:07:11.201154+00:00"
+        "amazon": "2026-12-07T21:32:39.212222+00:00"
       },
       "lowest_price": 649.99,
       "lowest_at": "amazon",
@@ -116,11 +116,12 @@
       "previous_lowest": 649.99,
       "movement": "flat"
     },
+    "ram_klevv_fit_v": {},
     "motherboard": {
       "newegg": 229.0,
       "amazon": 189.99,
       "fetched_at": {
-        "amazon": "2026-12-07T07:07:11.201154+00:00"
+        "amazon": "2026-12-07T21:32:39.212222+00:00"
       },
       "lowest_price": 189.99,
       "lowest_at": "amazon",
@@ -134,7 +135,7 @@
       "amazon": 999.95,
       "fetched_at": {
         "microcenter": "2026-12-02T13:39:59.797965+00:00",
-        "amazon": "2026-12-07T07:07:11.201154+00:00"
+        "amazon": "2026-12-07T21:32:39.212222+00:00"
       },
       "lowest_price": 999.95,
       "lowest_at": "amazon",
@@ -145,20 +146,21 @@
     "storage_2tb": {
       "microcenter": 349.99,
       "amazon": 499.99,
-      "pricify": 349.99,
-      "pricify_store": "Micro Center (in store)",
+      "pricify": 399.99,
+      "pricify_store": "Central Computers (in store)",
       "pricify_url": "https://ssd.live/ssds/western-digital-wd_black-sn850x-2tb-m2-2280-nvme-pcie-40",
       "fetched_at": {
         "microcenter": "2026-11-30T20:57:47.571401+00:00",
-        "amazon": "2026-12-07T07:07:11.201154+00:00",
-        "pricify": "2026-11-30T04:59:59+00:00"
+        "amazon": "2026-12-07T21:32:39.212222+00:00",
+        "pricify": "2026-12-07T04:59:59+00:00"
       },
-      "lowest_price": 349.99,
+      "lowest_price": 399.99,
       "lowest_at": "pricify",
       "stale": false,
       "previous_lowest": 349.99,
-      "movement": "flat"
+      "movement": "up"
     },
+    "storage_samsung_990_pro_2tb": {},
     "case": {
       "newegg": 236.0,
       "microcenter": 194.99,
@@ -177,19 +179,20 @@
       "newegg": 139.0,
       "microcenter": 121.59,
       "amazon": 139.99,
-      "pricify": 121.59,
+      "pricify": 139.99,
       "pricify_store": "Amazon",
       "pricify_url": "https://psu.live/psus/corsair-rme-1000w-80-gold-fully-modular",
       "fetched_at": {
         "microcenter": "2026-11-25T00:27:24.025485+00:00",
-        "amazon": "2026-12-07T07:07:11.201154+00:00",
-        "pricify": "2026-11-30T04:59:59+00:00"
+        "amazon": "2026-12-07T21:32:39.212222+00:00",
+        "pricify": "2026-12-07T04:59:59+00:00"
       },
-      "lowest_price": 121.59,
-      "lowest_at": "pricify",
+      "lowest_price": 139.99,
+      "lowest_at": "amazon",
       "stale": false,
       "previous_lowest": 121.59,
-      "movement": "flat"
-    }
+      "movement": "up"
+    },
+    "psu_rm1000e_platinum": {}
   }
 }
