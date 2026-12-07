@@ -34,7 +34,7 @@
       "description": "Optional gaming and photo-processing GPU upgrade. 170-220+ FPS at 1440p Ultra with DLSS4/MFG. ~24 dBA load with a custom fan curve. Keep the existing RTX 3080 until 5080 pricing normalizes.",
       "url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5080-16G-VENTUS-3X-OC",
       "target_price": 999,
-      "raster_uplift_vs_rtx3080": "Approx. +55–60%",
+      "raster_uplift_vs_rtx3080": "Approx. +55\u201360%",
       "retailers": {
         "newegg": "https://www.newegg.com/msi-rtx-5080-16g-ventus-3x-oc-geforce-rtx-5080-16gb-graphics-card/p/N82E16814137930",
         "microcenter": "https://www.microcenter.com/product/693011/msi-nvidia-geforce-rtx-5080-ventus-3x-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card?storeid=085",
@@ -54,7 +54,7 @@
       "description": "Lower-cost RTX 5080 alternative with a compact triple-fan cooler. Same 16GB GDDR7 class as the Ventus, for gaming, streaming, clipping, and photo processing.",
       "url": "https://www.asus.com/us/motherboards-components/graphics-cards/prime/prime-rtx5080-o16g-evo/",
       "target_price": 999,
-      "raster_uplift_vs_rtx3080": "Approx. +55–60%",
+      "raster_uplift_vs_rtx3080": "Approx. +55\u201360%",
       "retailers": {
         "newegg": "https://www.newegg.com/asus-prime-rtx5080-o16g-evo-geforce-rtx-5080-16gb-video-card-triple-fans/p/9SIAYB7MAJ2055",
         "microcenter": "https://www.microcenter.com/product/711641/asus-nvidia-geforce-rtx-5080-prime-evo-oc-triple-fan-graphics-card",
@@ -75,7 +75,7 @@
       "description": "Large triple-fan RTX 5080 alternative for gaming, streaming, clipping, and photo processing.",
       "url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5080-16G-GAMING-TRIO-OC",
       "target_price": 999,
-      "raster_uplift_vs_rtx3080": "Approx. +55–60%",
+      "raster_uplift_vs_rtx3080": "Approx. +55\u201360%",
       "retailers": {
         "newegg": null,
         "microcenter": "https://www.microcenter.com/product/690264/msi-nvidia-geforce-rtx-5080-gaming-trio-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
@@ -96,7 +96,7 @@
       "description": "More compact triple-fan RTX 5080 alternative for gaming, streaming, clipping, and photo processing.",
       "url": "https://www.gigabyte.com/Graphics-Card/GV-N5080WF3OC-16GD",
       "target_price": 999,
-      "raster_uplift_vs_rtx3080": "Approx. +55–60%",
+      "raster_uplift_vs_rtx3080": "Approx. +55\u201360%",
       "retailers": {
         "newegg": "https://www.newegg.com/gigabyte-windforce-gv-n5080wf3oc-16gd-geforce-rtx-5080-16gb-graphics-card-triple-fans/p/N82E16814932754",
         "microcenter": "https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
@@ -123,7 +123,7 @@
         "microcenter": "https://www.microcenter.com/product/690048/asus-nvidia-geforce-rtx-5070-ti-prime-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
         "amazon": "https://www.amazon.com/dp/B0DS6V7L5M"
       },
-      "in_build": true,
+      "in_build": false,
       "note": "Lower-cost alternative; not in build total.",
       "pricify": {
         "site": "rtx.live",
