@@ -250,6 +250,7 @@ def format_telegram(results, parts_meta, budget, extras_total, now):
     lines = []
     variable_total = 0
     any_moved = False
+    missing_build_prices = []
 
     for part_id, data in results.items():
         lowest = data.get("lowest_price")
@@ -267,6 +268,8 @@ def format_telegram(results, parts_meta, budget, extras_total, now):
 
         if lowest is None:
             lines.append(f"⚠️ {name} — no price fetched")
+            if parts_meta[part_id].get("in_build", True):
+                missing_build_prices.append(name)
             continue
 
         if mov in ("up", "down") and prev is not None:
@@ -284,7 +287,10 @@ def format_telegram(results, parts_meta, budget, extras_total, now):
     vs_budget = budget - grand_total
 
     lines.append("─" * 36)
-    lines.append(f"Build total:  ${grand_total:,.0f}")
+    total_label = "Build total (partial)" if missing_build_prices else "Build total"
+    lines.append(f"{total_label}:  ${grand_total:,.0f}")
+    if missing_build_prices:
+        lines.append(f"Missing build prices: {', '.join(missing_build_prices)}")
     lines.append(f"vs budget:    ${vs_budget:+,.0f}")
 
     return "\n".join(lines), any_moved
@@ -309,7 +315,7 @@ def main(dry_run=False):
 
     previous = load_previous()
     prev_parts = previous.get("parts", {})
-    extras_total = sum(e["fixed_price"] for e in build.get("extras", []))
+    extras_total = sum(e["fixed_price"] for e in build.get("extras", []) if e.get("in_build", True))
 
     ccc_prices = {}
     if CCC_RSS_URL:

@@ -137,6 +137,8 @@
       "description": "64GB AMD EXPO-tuned DDR5-6000 for AM5. CL30 timings \u2014 tighter than CL40. DDR5-6000 is the Zen5 sweet spot; speed above this gives <1% gain.",
       "url": "https://www.gskill.com/product/165/396/1691400033/F5-6000J3040G32GX2-FX5",
       "target_price": 196,
+      "in_build": false,
+      "alternative_to": "ram_klevv_fit_v",
       "retailers": {
         "newegg": "https://www.newegg.com/g-skill-64gb-ddr5-6000/p/N82E16820374518",
         "microcenter": "https://www.microcenter.com/product/668981/gskill-flare-x5-series-64gb-(2-x-32gb)-ddr5-6000-pc5-48000-cl30-dual-channel-desktop-memory-kit-f5-6000j3040g32gx2-fx5-black?storeid=085",
@@ -155,7 +157,7 @@
       "url": "https://www.gskill.com/product/165/396/1673491242/F5-6000J3038F16GX2-FX5",
       "target_price": 110,
       "in_build": false,
-      "alternative_to": "ram",
+      "alternative_to": "ram_klevv_fit_v",
       "retailers": {
         "newegg": "https://www.newegg.com/g-skill-flare-x5-32gb-2-x-16gb-ddr5-6000-pc5-48000-cas-latency-cl30-desktop-memory-black/p/N82E16820374783",
         "microcenter": "https://www.microcenter.com/product/661189/gskill-flare-x5-series-32gb-(2-x-16gb)-ddr5-6000-pc5-48000-cl30-dual-channel-desktop-memory-kit-f5-6000j3038f16gx2-fx5-black?storeid=085",
@@ -164,6 +166,17 @@
       "pricify": {
         "site": "rams.live",
         "part_number": "F5-6000J3038F16GX2-FX5"
+      }
+    },
+    {
+      "id": "ram_klevv_fit_v",
+      "name": "KLEVV FIT V 32GB DDR5-6000 CL30 (2x16GB)",
+      "category": "memory",
+      "description": "32GB DDR5-6000 CL30 kit in the current build.",
+      "retailers": {},
+      "pricify": {
+        "site": "rams.live",
+        "part_number": "5AGU880-60A300L"
       }
     },
     {
@@ -190,6 +203,8 @@
       "description": "7,000/6,600 MB/s. Fast game loads and Portal SDK map compiles. Old SSDs reused for 12TB+ total.",
       "url": "https://www.westerndigital.com/products/internal-drives/wd-black-sn850x-nvme-ssd?sku=WDS400T2X0E",
       "target_price": 260,
+      "in_build": false,
+      "alternative_to": "storage_samsung_990_pro_2tb",
       "retailers": {
         "newegg": "https://www.newegg.com/western-digital-4tb-black-sn850x-nvme/p/N82E16820250244",
         "microcenter": "https://www.microcenter.com/product/652494/wd-black-sn850x-4tb-112l-3d-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd?storeid=085",
@@ -208,7 +223,7 @@
       "url": "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn850x-nvme-ssd?sku=WDS200T2X0E-00BCA0",
       "target_price": 150,
       "in_build": false,
-      "alternative_to": "storage",
+      "alternative_to": "storage_samsung_990_pro_2tb",
       "retailers": {
         "newegg": "https://www.newegg.com/western-digital-2tb-black-sn850x-nvme/p/N82E16820250247",
         "microcenter": "https://www.microcenter.com/product/652493/wd-black-sn850x-2tb-112l-3d-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd?storeid=085",
@@ -218,6 +233,13 @@
         "site": "ssd.live",
         "part_number": "WDS200T2X0E"
       }
+    },
+    {
+      "id": "storage_samsung_990_pro_2tb",
+      "name": "Samsung 990 PRO 2TB PCIe 4.0 NVMe",
+      "category": "storage",
+      "description": "2TB PCIe 4.0 M.2 SSD in the current build.",
+      "retailers": {}
     },
     {
       "id": "case",
@@ -243,6 +265,8 @@
       "description": "Zero-RPM fan mode below 40% load \u2014 completely silent at idle/light gaming. Headroom for future GPU upgrades.",
       "url": "https://www.corsair.com/us/en/p/psu/cp-9020297-na/rme-series-rm1000e-fully-modular-low-noise-atx-power-supply-cp-9020297-na",
       "target_price": 150,
+      "in_build": false,
+      "alternative_to": "psu_rm1000e_platinum",
       "retailers": {
         "newegg": "https://www.newegg.com/corsair-rmx-series-atx-3-1-compatible-1000-w-cybenetics-gold-power-supply-black-rm1000e/p/N82E16817139337",
         "microcenter": "https://www.microcenter.com/product/689530/corsair-rme-series-rm1000e-1000-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible?storeid=085",
@@ -252,16 +276,22 @@
         "site": "psu.live",
         "part_number": "CP-9020297-NA"
       }
+    },
+    {
+      "id": "psu_rm1000e_platinum",
+      "name": "Corsair RM1000e 1000W Cybenetics Platinum",
+      "category": "power supply",
+      "description": "1000W fully modular power supply in the current build.",
+      "retailers": {}
     }
   ],
   "extras": [
     {
       "id": "cooler",
-      "name": "Arctic Liquid Freezer III 360 Pro",
+      "name": "Arctic Liquid Freezer III Pro 360 A-RGB",
       "category": "cpu cooler",
       "description": "Quietest 360mm AIO available. <22 dBA idle, ~25 dBA load. Keeps 9850X3D under 65C.",
-      "url": "https://www.arctic.de/en/Liquid-Freezer-III-360/ACFRE00136A",
-      "fixed_price": 130,
+      "fixed_price": 76.99,
       "retailers": {
         "amazon": "https://www.amazon.com/ARCTIC-Liquid-Freezer-III-Pro/dp/B0DLWGG85P"
       }
@@ -273,6 +303,7 @@
       "description": "Sub-20 dBA case airflow. Replaces stock fans for ultimate quiet operation. MC sells individually \u2014 link is per-unit.",
       "url": "https://www.noctua.at/en/products/nf-a12x25-pwm",
       "fixed_price": 80,
+      "in_build": false,
       "retailers": {
         "amazon": "https://www.amazon.com/Noctua-Bundle-NF-A12x25-chromax-Black-swap-NA-SFMA1/dp/B09J91NJVN",
         "microcenter": "https://www.microcenter.com/product/617829/noctua-nf-a12x25-pwm-sso2-bearing-120mm-case-fan?storeid=085"
@@ -284,7 +315,8 @@
       "category": "os",
       "description": "Moving the Windows 10 Pro license from TYRANT1 \u2014 activates Windows 11 Pro. Only works if it is a retail key (OEM keys are tied to the old board); otherwise this is ~$140. Required for DX12 Ultimate and Arc Raiders optimization.",
       "url": "https://www.microsoft.com/en-us/windows/windows-11",
-      "fixed_price": 0
+      "fixed_price": 0,
+      "in_build": false
     }
   ]
 }

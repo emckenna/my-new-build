@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       gpu_id:
-        description: "GPU ID from the GPU Options page"
+        description: "GPU ID from the GPU Options page, or existing for the reused RTX 3080"
         required: true
         type: string
 

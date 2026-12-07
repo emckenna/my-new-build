@@ -100,5 +100,8 @@ curl -s -X POST \
 Edit `parts.json` and push. The bot commits on every run, so pull first. The dashboard redeploys automatically.
 
 - `"in_build": false` keeps a part tracked but leaves it out of the total (used for the deferred GPU and for alternatives)
+- Set `"in_build": false` on an extra to exclude its fixed price from totals.
 - `"alternative_to": "<part id>"` shows how much swapping that part in would save or cost
 - The Amazon link must point to the exact product — the CCC price is matched on its ASIN
+
+To select the reused RTX 3080 instead of a tracked GPU upgrade, run the Set global GPU workflow with GPU ID `existing`.

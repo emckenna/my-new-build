@@ -93,7 +93,13 @@
         const baseTotal = parts.parts
           .filter(part => part.in_build !== false && part.category !== 'video card')
           .reduce((sum, part) => sum + (priceMap[part.id]?.lowest_price ?? 0), 0)
-          + parts.extras.reduce((sum, extra) => sum + extra.fixed_price, 0);
+          + parts.extras.filter(extra => extra.in_build !== false)
+            .reduce((sum, extra) => sum + extra.fixed_price, 0);
+        const missingBuildPrices = parts.parts.filter(part =>
+          part.in_build !== false && part.category !== 'video card' && priceMap[part.id]?.lowest_price == null);
+        if (missingBuildPrices.length) {
+          setStatus(`Totals are partial: ${missingBuildPrices.length} build component prices are missing.`);
+        }
         const currentId = selectedId();
 
         tableBody.innerHTML = gpuParts.map(part => {

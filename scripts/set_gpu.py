@@ -16,12 +16,12 @@ def main():
         data = json.load(file)
 
     gpu_ids = {part["id"] for part in data["parts"] if part.get("category") == "video card"}
-    if gpu_id not in gpu_ids:
+    if gpu_id != "existing" and gpu_id not in gpu_ids:
         raise SystemExit(f"unknown GPU ID: {gpu_id}")
 
     for part in data["parts"]:
         if part.get("category") == "video card":
-            part["in_build"] = part["id"] == gpu_id
+            part["in_build"] = gpu_id != "existing" and part["id"] == gpu_id
 
     with open(PARTS_FILE, "w") as file:
         json.dump(data, file, indent=2)

@@ -41,7 +41,7 @@ def main():
     prices_data = load("prices.json")
     parts = {part["id"]: part for part in parts_data["parts"]}
     prices = prices_data.get("parts", {})
-    extras_total = sum(extra["fixed_price"] for extra in parts_data.get("extras", []))
+    extras_total = sum(extra["fixed_price"] for extra in parts_data.get("extras", []) if extra.get("in_build", True))
     build_parts = [part for part in parts.values() if part.get("in_build", True)]
     selected_gpu = next(
         (part for part in build_parts if part.get("category") == "video card"),
@@ -50,11 +50,16 @@ def main():
     summary_gpu = selected_gpu or parts.get("gpu")
     base_parts = [part for part in build_parts if part.get("category") != "video card"]
     base_total = sum(prices.get(part["id"], {}).get("lowest_price", 0) or 0 for part in base_parts)
-    build_total = base_total + extras_total
+    base_total += extras_total
     gpu_price = prices.get(summary_gpu["id"], {}).get("lowest_price") if summary_gpu else None
+    build_total = base_total + (gpu_price or 0) if selected_gpu else base_total
     with_gpu_total = build_total if selected_gpu else (
-        build_total + gpu_price if gpu_price is not None else None
+        base_total + gpu_price if gpu_price is not None else None
     )
+    missing_build_prices = [
+        part["name"] for part in build_parts
+        if prices.get(part["id"], {}).get("lowest_price") is None
+    ]
 
     reference = datetime.now(timezone.utc)
     stale = []
@@ -101,6 +106,8 @@ def main():
         "build": parts_data["build"]["name"],
         "budget": parts_data["build"]["budget"],
         "build_total": build_total,
+        "base_total": base_total,
+        "missing_build_prices": missing_build_prices,
         "selected_gpu": selected_gpu["name"] if selected_gpu else "Existing RTX 3080",
         "tracked_gpu": summary_gpu["name"] if summary_gpu else None,
         "selected_gpu_price": gpu_price,
@@ -121,7 +128,7 @@ def main():
         return
 
     print(report["build"])
-    print(f"Base total:        {money(report['build_total'])} (existing RTX 3080)")
+    print(f"Base total:        {money(report['base_total'])} (existing RTX 3080)")
     print(f"With tracked GPU:  {money(report['with_gpu_total'])}")
     print(f"Selected GPU:      {report['selected_gpu']}")
     if gpu_price is not None:
@@ -129,6 +136,8 @@ def main():
     print(f"Budget remaining:  {money(report['budget_remaining'])}")
     print(f"Last fetched:      {report['last_fetched'] or '—'}")
     print(f"Freshness issues:  {report['stale_count']} stale, {report['missing_count']} missing")
+    if missing_build_prices:
+        print(f"Build total is partial; missing prices: {', '.join(missing_build_prices)}")
     if movers:
         print("Recent movers:")
         for item in report["movers"][:5]:
