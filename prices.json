@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-07T21:32:39.212222+00:00",
+  "last_fetched": "2026-12-08T10:22:30.086218+00:00",
   "parts": {
     "cpu": {
       "newegg": 484.0,
@@ -10,7 +10,7 @@
       "pricify_url": "https://cpu.live/cpus/amd-ryzen-7-9850x3d",
       "fetched_at": {
         "microcenter": "2026-11-30T07:08:33.446678+00:00",
-        "amazon": "2026-12-07T21:32:39.212222+00:00",
+        "amazon": "2026-12-08T10:22:30.086218+00:00",
         "pricify": "2026-12-07T04:59:59+00:00"
       },
       "lowest_price": 399.99,
@@ -44,8 +44,8 @@
       "lowest_price": 2199.99,
       "lowest_at": "pricify",
       "stale": false,
-      "previous_lowest": 2349.99,
-      "movement": "down"
+      "previous_lowest": 2199.99,
+      "movement": "flat"
     },
     "gpu_5080_msi_gaming_trio": {
       "microcenter": 2349.99,
@@ -97,7 +97,7 @@
       "microcenter": 899.99,
       "amazon": 1284.77,
       "fetched_at": {
-        "amazon": "2026-12-07T21:32:39.212222+00:00"
+        "amazon": "2026-12-08T10:22:30.086218+00:00"
       },
       "lowest_price": 1284.77,
       "lowest_at": "amazon",
@@ -108,7 +108,7 @@
     "ram_32gb": {
       "amazon": 649.99,
       "fetched_at": {
-        "amazon": "2026-12-07T21:32:39.212222+00:00"
+        "amazon": "2026-12-08T10:22:30.086218+00:00"
       },
       "lowest_price": 649.99,
       "lowest_at": "amazon",
@@ -121,7 +121,7 @@
       "newegg": 229.0,
       "amazon": 189.99,
       "fetched_at": {
-        "amazon": "2026-12-07T21:32:39.212222+00:00"
+        "amazon": "2026-12-08T10:22:30.086218+00:00"
       },
       "lowest_price": 189.99,
       "lowest_at": "amazon",
@@ -132,16 +132,16 @@
     "storage": {
       "newegg": 665.0,
       "microcenter": 899.99,
-      "amazon": 999.95,
+      "amazon": 949.99,
       "fetched_at": {
         "microcenter": "2026-12-02T13:39:59.797965+00:00",
-        "amazon": "2026-12-07T21:32:39.212222+00:00"
+        "amazon": "2026-12-08T10:22:30.086218+00:00"
       },
-      "lowest_price": 999.95,
+      "lowest_price": 949.99,
       "lowest_at": "amazon",
       "stale": false,
       "previous_lowest": 999.95,
-      "movement": "flat"
+      "movement": "down"
     },
     "storage_2tb": {
       "microcenter": 349.99,
@@ -157,8 +157,8 @@
       "lowest_price": 399.99,
       "lowest_at": "pricify",
       "stale": false,
-      "previous_lowest": 349.99,
-      "movement": "up"
+      "previous_lowest": 399.99,
+      "movement": "flat"
     },
     "storage_samsung_990_pro_2tb": {},
     "case": {
@@ -184,14 +184,14 @@
       "pricify_url": "https://psu.live/psus/corsair-rme-1000w-80-gold-fully-modular",
       "fetched_at": {
         "microcenter": "2026-11-25T00:27:24.025485+00:00",
-        "amazon": "2026-12-07T21:32:39.212222+00:00",
+        "amazon": "2026-12-08T10:22:30.086218+00:00",
         "pricify": "2026-12-07T04:59:59+00:00"
       },
       "lowest_price": 139.99,
       "lowest_at": "amazon",
       "stale": false,
-      "previous_lowest": 121.59,
-      "movement": "up"
+      "previous_lowest": 139.99,
+      "movement": "flat"
     },
     "psu_rm1000e_platinum": {}
   }
