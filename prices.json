@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-18T04:38:26.096263+00:00",
+  "last_fetched": "2026-12-18T14:47:13.473404+00:00",
   "parts": {
     "cpu": {
       "newegg": 484.0,
@@ -10,7 +10,7 @@
       "pricify_url": "https://cpu.live/cpus/amd-ryzen-7-9850x3d",
       "fetched_at": {
         "microcenter": "2026-11-30T07:08:33.446678+00:00",
-        "amazon": "2026-12-18T04:38:26.096263+00:00",
+        "amazon": "2026-12-18T14:47:13.473404+00:00",
         "pricify": "2026-12-14T04:59:59+00:00"
       },
       "lowest_price": 419.99,
@@ -97,7 +97,7 @@
       "microcenter": 899.99,
       "amazon": 1284.77,
       "fetched_at": {
-        "amazon": "2026-12-18T04:38:26.096263+00:00"
+        "amazon": "2026-12-18T14:47:13.473404+00:00"
       },
       "lowest_price": 1284.77,
       "lowest_at": "amazon",
@@ -108,7 +108,7 @@
     "ram_32gb": {
       "amazon": 639.99,
       "fetched_at": {
-        "amazon": "2026-12-18T04:38:26.096263+00:00"
+        "amazon": "2026-12-18T14:47:13.473404+00:00"
       },
       "lowest_price": 639.99,
       "lowest_at": "amazon",
@@ -121,7 +121,7 @@
       "newegg": 229.0,
       "amazon": 189.99,
       "fetched_at": {
-        "amazon": "2026-12-18T04:38:26.096263+00:00"
+        "amazon": "2026-12-18T14:47:13.473404+00:00"
       },
       "lowest_price": 189.99,
       "lowest_at": "amazon",
@@ -132,12 +132,12 @@
     "storage": {
       "newegg": 665.0,
       "microcenter": 899.99,
-      "amazon": 959.95,
+      "amazon": 955.68,
       "fetched_at": {
         "microcenter": "2026-12-02T13:39:59.797965+00:00",
-        "amazon": "2026-12-18T04:38:26.096263+00:00"
+        "amazon": "2026-12-18T14:47:13.473404+00:00"
       },
-      "lowest_price": 959.95,
+      "lowest_price": 955.68,
       "lowest_at": "amazon",
       "stale": false,
       "previous_lowest": 959.95,
@@ -184,7 +184,7 @@
       "pricify_url": "https://psu.live/psus/corsair-rme-1000w-80-gold-fully-modular",
       "fetched_at": {
         "microcenter": "2026-11-25T00:27:24.025485+00:00",
-        "amazon": "2026-12-18T04:38:26.096263+00:00",
+        "amazon": "2026-12-18T14:47:13.473404+00:00",
         "pricify": "2026-12-07T04:59:59+00:00"
       },
       "lowest_price": 139.99,
