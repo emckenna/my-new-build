@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-27T04:57:12.458796+00:00",
+  "last_fetched": "2026-12-27T15:10:54.336958+00:00",
   "parts": {
     "cpu": {
       "newegg": 484.0,
@@ -140,8 +140,8 @@
       "lowest_price": 899.0,
       "lowest_at": "amazon",
       "stale": false,
-      "previous_lowest": 929.0,
-      "movement": "down"
+      "previous_lowest": 899.0,
+      "movement": "flat"
     },
     "storage_2tb": {
       "microcenter": 349.99,
